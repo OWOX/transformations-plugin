@@ -359,7 +359,7 @@ To duplicate an existing Transformation, follow the steps below:
 1.  Open the page of the Transformation you wish to reproduce.
 2.  Hit the context menu icon and select "Copy transformation to clipboard."
 3.  Open the Transformations plugin and create a new blank Transformation.
-4.  Find the context menu icon again and choose "Paste transformation to clipboard."
+4.  Find the context menu icon again and choose "Paste transformation from clipboard."
 5.  The new Transformation will inherit the copied name, prefixed with "Copy of...," along with the list of variables (if any), the operations, their code, description, and Destination settings. But Triggers are not copied, so you must create a new one if you want your Transformation to run automatically.
 6.  Please make any necessary changes to the new Transformation, and remember to save your changes.
 
