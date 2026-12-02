@@ -46,7 +46,7 @@ An Operation is an SQL code snippet saved in the editor. This SQL code executes 
 
 ### Terms of Usage
 
-Read the terms of use in [this article with examples](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
+Read the terms of use in [this article with examples](https://www.owox.com/docs/getting-started/billing/consumption-units/).
 
 ## Create and run transformations: step-by-step instructions
 

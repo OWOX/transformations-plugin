@@ -208,7 +208,7 @@ Here you can see an empty list of triggers...
 
 ![trgrs15new.png](https://cdn.owox.com/plugins/transformations/transformation-settings/21/public)
 
-You can create multiple triggers for a Transformation. Please note that each Transformation run is charged according to the terms of use. Read more in [this article](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
+You can create multiple triggers for a Transformation. Please note that each Transformation run is charged according to the terms of use. Read more in [this article](https://www.owox.com/docs/getting-started/billing/consumption-units/).
 
 ### Time trigger
 
