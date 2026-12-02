@@ -85,7 +85,7 @@ To facilitate convenient data import from any data source: like databases such a
     You can export data from any data source in CSV format and upload it to a chosen cloud storage service, such as Google Cloud Storage, Amazon S3, or Google Drive.
     
 2.  **Granting Access to Storage**  
-    Then, it [grants our Service Account access](https://www.owox.com/docs/owox-extension/) to this Storage where the data is stored.
+    Then, it grants our Service Account access to this Storage where the data is stored.
     
 3.  **Script Development and Setup**  
     We develop a custom script for data processing in Transformation, which automatically loads the data into Google BigQuery from Storage.

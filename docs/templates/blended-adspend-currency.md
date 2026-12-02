@@ -25,7 +25,7 @@ All costs received as a result of Blended Adspend are exclusive of taxes. Learn 
 
 ### Getting started requirements
 
--   You created a unified dataset **OWOXBI\_BlendedAdSpend** as a destination for pipelines and custom data. [The link](https://www.owox.com/docs/storages/google-bigquery/) provides instructions about creating and sharing datasets with OWOX BI.  
+-   You created a unified dataset **OWOXBI\_BlendedAdSpend** as a destination for pipelines and custom data. See how to [create a dataset](https://cloud.google.com/bigquery/docs/datasets) and [share it with OWOX BI](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi).  
     
     > **Note:**  
     > Otherwise, you must modify the default variables in the transformation template and replace the existing dataset variable names _OWOXBI\_BlendedAdSpend_ with the ones specific to your dataset.
@@ -123,7 +123,7 @@ Please, note, that date ranges should be filled with date\_start and date\_end v
 -   In row 5 of the template, there is an example of filling in data for 2 months.
 -   In row 6 of the template, there is an example of filling in data for 1 week.
 
-**Step 3.** Follow the [instructions](https://www.owox.com/docs/sources/google-sheets/) for using the Google Sheets document as a data source for the BigQuery table. 
+**Step 3.** To use the Google Sheets document as a data source for the BigQuery table, share the document with the OWOX BI service account as a Viewer (the account is shown on the '**Used datasets**' tab). Read more in the Google Cloud guide [Query Google Drive data](https://cloud.google.com/bigquery/docs/external-data-drive). 
 
 **Step 4.** Change the variable `{{table_id_custom}}` in the 'Blended Adspend + GA4 Cost Data Import' transformation template to the table's name. For example, if the table has the name 'cute-gbq-project.OWOXBI\_BlendedAdSpend.custom\_data', specify 'custom\_data' in the variable:
 

@@ -27,14 +27,13 @@ Why you should build your solution with OWOX BI Transformation:
 -   [Use variables](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#dynamic-variables) for date ranges, project/dataset/table names, etc. This will speed up your efficiency.
 -   Get up-to-date data for your reports without headaches by [using the auto-run triggers](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#triggers-tab): by time or by dependency.
 -   Clear and helpful [history log](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#run-history-tab). You can monitor data processing at any time.
--   Track how data moves and transforms in analyst-friendly UI ([OWOX BI Workspace](https://www.owox.com/docs/getting-started/)).
 -   [Templates gallery](https://github.com/OWOX/transformations-plugin/tree/main/docs/templates) with pre-build Transformations.
 
 ### Getting started requirements
 
--   You are using the Google Cloud Platform and have an active project ([how to set up GCP](https://www.owox.com/docs/storages/google-bigquery/)).
+-   You are using the Google Cloud Platform and have an active project ([how to set up GCP](https://cloud.google.com/resource-manager/docs/creating-managing-projects)).
 -   The data you will work with is stored in Google BigQuery.
--   You have access to this data as **BigQuery Admin** or **BigQuery Data Owner**, and you can share access to the OWOX BI service account ([how to share access](https://www.owox.com/docs/storages/google-bigquery/)).
+-   You have access to this data as **BigQuery Admin** or **BigQuery Data Owner**, and you can share access to the OWOX BI service account ([how to share access](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi)).
 -   Your plan includes OWOX BI Transformation. If you don't see it in the OWOX BI interface, contact your OWOX manager ([bi@owox.com](bi@owox.com)).
 
 ### Transformations and Operations
@@ -47,7 +46,7 @@ An Operation is an SQL code snippet saved in the editor. This SQL code executes 
 
 ### Terms of Usage
 
-Read the terms of use in [this article with examples](https://www.owox.com/docs/getting-started/consumption-units/).
+Read the terms of use in [this article with examples](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
 
 ## Create and run transformations: step-by-step instructions
 
@@ -114,7 +113,7 @@ Variables allow you to set values applied in multiple Operations without changin
 
 3.2. If a Transformation uses data from BigQuery datasets that are not accessible to OWOX BI, the Transformation cannot be successfully executed. To run the Transformation and obtain the execution results for each Operation, you need to grant access to all the used datasets. To do this, click on the '**Share used dataset**' button. You can read more details in [this article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
 
-3.3. (Optional) If you use a BigQuery table with data from Google Sheet documents then check [this article](https://www.owox.com/docs/sources/google-sheets/).
+3.3. (Optional) If you use a BigQuery table with data from Google Sheet documents, share the document with the OWOX BI service account as a Viewer (the account is shown on the '**Used datasets**' tab). Read more in the Google Cloud guide [Query Google Drive data](https://cloud.google.com/bigquery/docs/external-data-drive).
 
 ### Step 4. Run the Transformation manually
 

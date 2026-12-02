@@ -194,7 +194,7 @@ The Transformation uses this access on its next run; you do not need to do anyth
 
 ### How to use Google Sheets document as a data source for BigQuery table
 
-If you use a BigQuery table with data from Google Sheet documents then check [this article](https://www.owox.com/docs/sources/google-sheets/).
+If you use a BigQuery table with data from Google Sheet documents, share the document with the OWOX BI service account as a Viewer (the account is shown on the '**Used datasets**' tab). Read more in the Google Cloud guide [Query Google Drive data](https://cloud.google.com/bigquery/docs/external-data-drive).
 
 ## Triggers tab
 
@@ -208,7 +208,7 @@ Here you can see an empty list of triggers...
 
 ![trgrs15new.png](https://cdn.owox.com/plugins/transformations/transformation-settings/21/public)
 
-You can create multiple triggers for a Transformation. Please note that each Transformation run is charged according to the terms of use. Read more in [this article](https://www.owox.com/docs/getting-started/consumption-units/).
+You can create multiple triggers for a Transformation. Please note that each Transformation run is charged according to the terms of use. Read more in [this article](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
 
 ### Time trigger
 
