@@ -16,11 +16,9 @@ In this article, we will guide you on where to find and explore the full list of
 
 All the templates are organized in the "[Templates gallery](https://github.com/OWOX/transformations-plugin/tree/main/docs/templates)" category of our Help Center. Here, you can find detailed descriptions for each template, from its configuration to the data schema in the final BigQuery table.
 
-### List of available templates in the OWOX BI interface
+### List of available templates in the Transformations plugin
 
-To access the templates from the product interface, open the Transformations plugin in OWOX Data Marts and click “**New transformation**”.
-
-![\_\_\_110.png](https://cdn.owox.com/plugins/transformations/templates-readme/02/public)
+To access the templates from the product interface, open the Transformations plugin in OWOX Data Marts ('**Plugins**' → '**Transformations**' in the sidebar) and click “**New transformation**”.
 
 On the next screen, you will see a full list of available Transformation templates.  
 ![\_\_\_111.png](https://cdn.owox.com/plugins/transformations/templates-readme/03/public)
@@ -65,7 +63,7 @@ For instance, the "[Blended Adspend + GA4 Cost Data Import](https://github.com/O
 
 ### Step 3. Share access to used datasets
 
-On the **Used datasets** tab, you can see a list of datasets specified in the SQL queries of this Transformation. If the service account OWOX BI doesn't have access to a dataset, you will see a red text saying "No access."
+On the **Used datasets** tab, you can see a list of datasets specified in the SQL queries of this Transformation. If access to a dataset has not been shared through OWOX BI, you will see a red text saying "No access."
 
 ![\_\_\_\_03.png](https://cdn.owox.com/plugins/transformations/templates-readme/07/public)
 

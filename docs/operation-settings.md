@@ -43,7 +43,7 @@ In the “Project.dataset.table” field, specify the name of the project, datas
 > The Google Cloud Project must be created in advance in the Google Console interface, following [this guide](https://cloud.google.com/resource-manager/docs/creating-managing-projects).
 
 > **Important note #2.**  
-> Save your changes. If a Transformation uses data from BigQuery datasets that are not accessible to OWOX BI, the Transformation cannot be successfully executed. In this case, you need to open the 'Used datasets' tab and click on the '**Share used datasets**' button. Read more in [this article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
+> Save your changes. If a Transformation uses data from BigQuery datasets that are not accessible to OWOX BI, the Transformation cannot be successfully executed. In this case, you need to open the 'Used datasets' tab and click on the '**Share used dataset**' button. Read more in [this article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
 
 You can specify a non-existent table in Google BigQuery. The table will be automatically created in the selected dataset while the Transformation runs.
 
@@ -108,7 +108,7 @@ In this case, there might be a typo in the project, dataset, or table name. Plea
 
 ![\_\_\_11.png](https://cdn.owox.com/plugins/transformations/operation-settings/11/public)
 
-In this case, grant the OWOX BI service account access to the dataset used in this transformation: on the '**Used datasets**' tab, click the '**Share used datasets**' button and sign in with Google, or [grant access in BigQuery by hand](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#grant-access-in-bigquery-by-hand). Read more in the article [How to share BigQuery dataset with OWOX BI](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi).
+In this case, grant the OWOX BI service account access to the dataset used in this transformation: save the Transformation, then on the '**Used datasets**' tab click the '**Share used dataset**' button and sign in with Google, or [grant access in BigQuery by hand](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#grant-access-in-bigquery-by-hand). Read more in the article [How to share BigQuery dataset with OWOX BI](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi).
 
 When the code validation is successfully passed, you will see a green mark that says "Valid SQL code." You can proceed to the next step of this instruction.
 

@@ -107,7 +107,7 @@ To delete a variable, click on it in the list. Then click the Delete button in t
 
 ## Used datasets tab
 
-The '**Used datasets**' tab displays a list of BigQuery datasets that are used in the Transformation. Here you can also check if the dataset has been granted access to the OWOX BI service account. If access is not granted, the Transformation will not run successfully. In this article, we explain how to configure access to the used datasets and successfully launch your Transformation.
+The '**Used datasets**' tab displays a list of BigQuery datasets that are used in the Transformation. Here you can also check whether access to the dataset was shared with the OWOX BI service account through OWOX BI. The Transformation runs successfully only if the service account has access to every dataset. In this article, we explain how to configure access to the used datasets and successfully launch your Transformation.
 
 ### How it works
 
@@ -130,8 +130,8 @@ Go to the '**Used datasets**' tab to view the list of used datasets that display
 
 -   Project and dataset IDs;
 -   Status:
-    -   ‘**No access**’ means that the OWOX BI service account does not have access to the dataset;
-    -   ‘**Granted**’ means that access to the dataset is configured, and OWOX BI can read and modify data in that dataset.
+    -   ‘**No access**’ means that access to the dataset has not been shared through OWOX BI. If you granted it in BigQuery by hand, the status can stay (see [Grant access in BigQuery by hand](#grant-access-in-bigquery-by-hand));
+    -   ‘**Granted**’ means that access to the dataset was shared through OWOX BI, and OWOX BI can read and modify data in that dataset.
 
 By clicking on the Dataset ID, you can expand additional information about it.
 
@@ -150,11 +150,11 @@ For 'Granted' status you will see the list of Operations that use this dataset a
 
 If a Transformation uses data from BigQuery datasets that are not accessible to OWOX BI, the Transformation cannot be successfully executed.
 
-To run the Transformation and obtain the execution results for each Operation, you need to grant access to all the used datasets. To do this, click on the '**Share used datasets**' button.
+To run the Transformation and obtain the execution results for each Operation, you need to grant access to all the used datasets. To do this, click on the '**Share used dataset**' button.
 
 ![04.png](https://cdn.owox.com/plugins/transformations/transformation-settings/15/public)
 
-Open [this instruction](https://www.owox.com/docs/storages/google-bigquery/) and follow steps 4 and 5 to grant access to each dataset. You need to authenticate with a Google account that you use in BigQuery with either the '**BigQuery Admin**' or '**BigQuery Data Owner**' role.
+In the sidebar, click '**Continue with Google**' and sign in with a Google account that you use in BigQuery with either the '**BigQuery Admin**' or '**BigQuery Data Owner**' role. OWOX BI then grants the service account access to each dataset.
 
 ![08.png](https://cdn.owox.com/plugins/transformations/transformation-settings/16/public)
 
@@ -166,7 +166,7 @@ If everything goes smoothly, the statuses in the dataset list will be updated, a
 
 ![10.png](https://cdn.owox.com/plugins/transformations/transformation-settings/18/public)
 
-To view the error log click on the "?" icon. Close this popup, fix errors, and try to share the datasets again by clicking on the '**Share used datasets**' button.
+To view the error log click on the "?" icon. Close this popup, fix errors, and try to share the datasets again by clicking on the '**Share used dataset**' button.
 
 When all datasets have the 'Granted' status, the red warning text next to the 'Run' button will disappear.
 
@@ -187,10 +187,10 @@ To grant access in BigQuery:
 3. Paste the OWOX BI service account into the '**New principals**' field.
 4. Select the '**BigQuery Data Editor**' role and click '**Save**'.
 
-The Transformation uses this access on its next run; you do not need to do anything else in OWOX BI.
+The Transformation uses this access on its next run; you do not need to do anything else in OWOX BI. BigQuery picks the location of each query from the tables it reads, so this works for datasets in any location.
 
 > **Note:**  
-> The '**Used datasets**' tab lists only the datasets shared through OWOX BI. After you grant access by hand, a dataset can still show the '**No access**' status there, and the warning next to the 'Run' button can stay. This affects only what the list shows: the Transformation runs with the access the service account actually has.
+> The '**Granted**' status on the '**Used datasets**' tab reflects only access shared through OWOX BI. After you grant access by hand, a dataset can still show the '**No access**' status there, and the warning next to the 'Run' button can stay. This affects only what the list shows: the Transformation runs with the access the service account actually has.
 
 ### How to use Google Sheets document as a data source for BigQuery table
 
@@ -299,7 +299,7 @@ Let's look at the example below. This means that the 'Untitled transformation' c
 
 ### Step-by-step setup
 
-1.1. Open the Transformations plugin in OWOX Data Marts and click the “**New transformation**” button.
+1.1. Open the Transformations plugin in OWOX Data Marts ('**Plugins**' → '**Transformations**' in the sidebar) and click the “**New transformation**” button.
 
 1.2. Create a **new blank** or **template-based** Transformation. Choose one option from the list in the sidebar:
 
@@ -358,7 +358,7 @@ To duplicate an existing Transformation, follow the steps below:
 
 1.  Open the page of the Transformation you wish to reproduce.
 2.  Hit the context menu icon and select "Copy transformation to clipboard."
-3.  Navigate to the Workspace page and create a new blank Transformation.
+3.  Open the Transformations plugin and create a new blank Transformation.
 4.  Find the context menu icon again and choose "Paste transformation to clipboard."
 5.  The new Transformation will inherit the copied name, prefixed with "Copy of...," along with the list of variables (if any), the operations, their code, description, and Destination settings. But Triggers are not copied, so you must create a new one if you want your Transformation to run automatically.
 6.  Please make any necessary changes to the new Transformation, and remember to save your changes.
@@ -367,17 +367,15 @@ By following these steps, you'll have successfully duplicated the selected Trans
 
 ## How to delete a Transformation
 
-OWOX BI offers users a user-friendly interface to manage their Transformations. If you need to delete a specific Transformation, you can do so from two different locations within the product interface: the Workspace list and the Transformations page. In this article, we will guide you through the process of deleting a Transformation from both locations.
+OWOX BI offers users a user-friendly interface to manage their Transformations. If you need to delete a specific Transformation, you can do so from two different locations within the product interface: the list of Transformations and the Transformation page. In this article, we will guide you through the process of deleting a Transformation from both locations.
 
-### Deleting a Transformation from the Workspace list
-
-![delete-transform-from-workspace.gif](https://cdn.owox.com/plugins/transformations/transformation-settings/45/public)
+### Deleting a Transformation from the list of Transformations
 
 1\. Find in the list the Transformation that you want to delete.
 
-2\. Click on the context menu icon.
+2\. Click on the context menu icon in its row.
 
-3\. Select the "Delete Transformation" option in the popup.
+3\. Select the "Delete" option in the popup.
 
 4\. To confirm the Transformation deletion, click the "Yes, delete Transformation" button in the popup.
 

@@ -51,15 +51,14 @@ Read the terms of use in [this article with examples](https://www.owox.com/docs/
 
 ## Create and run transformations: step-by-step instructions
 
-In this article, you will find step-by-step instructions about how to create a Transformation with a set of Operations and how to run it in the OWOX BI interface.
+In this article, you will find step-by-step instructions about how to create a Transformation with a set of Operations and how to run it in the Transformations plugin.
 
 > **Important:**  
 > Please make sure you meet the [minimum requirements](https://github.com/OWOX/transformations-plugin/blob/main/docs/quick-start.md#introduction) with OWOX BI Transformation functionality.
 
 ### Step 1. Create a new Transformation
 
-1.1. Open the Transformations plugin in OWOX Data Marts and click the “**New transformation**” button.  
-![Frame\_2025.png](https://cdn.owox.com/plugins/transformations/quick-start/02/public)
+1.1. Open the Transformations plugin in OWOX Data Marts ('**Plugins**' → '**Transformations**' in the sidebar) and click the “**New transformation**” button.
 
 1.2. Create a **new blank** or **template-based** Transformation. Choose one option from the list in the sidebar:
 
@@ -113,7 +112,7 @@ Variables allow you to set values applied in multiple Operations without changin
 
 ![02.png](https://cdn.owox.com/plugins/transformations/quick-start/11/public)
 
-3.2. If a Transformation uses data from BigQuery datasets that are not accessible to OWOX BI, the Transformation cannot be successfully executed. To run the Transformation and obtain the execution results for each Operation, you need to grant access to all the used datasets. To do this, click on the '**Share used datasets**' button. You can read more details in [this article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
+3.2. If a Transformation uses data from BigQuery datasets that are not accessible to OWOX BI, the Transformation cannot be successfully executed. To run the Transformation and obtain the execution results for each Operation, you need to grant access to all the used datasets. To do this, click on the '**Share used dataset**' button. You can read more details in [this article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
 
 3.3. (Optional) If you use a BigQuery table with data from Google Sheet documents then check [this article](https://www.owox.com/docs/sources/google-sheets/).
 
