@@ -58,14 +58,10 @@ In this article, you will find step-by-step instructions about how to create a T
 
 ### Step 1. Create a new Transformation
 
-1.1. Go to the [Workspace page](https://bi.owox.com/ui/app/none/workspace). While you do not have any Pipeline, Streaming, or Transformation yet, then you will see the Welcome screen. Click on the “**New transformation**” button.  
+1.1. Open the Transformations plugin in OWOX Data Marts and click the “**New transformation**” button.  
 ![Frame\_2025.png](https://cdn.owox.com/plugins/transformations/quick-start/02/public)
 
-1.2. Otherwise, click the "**\+ New...**" button in the top panel over the diagram if you have one or more Pipeline, Streaming, or Transformation. Click on the “Transformation” menu item.
-
-![\_\_\_\_create-transfrom.png](https://cdn.owox.com/plugins/transformations/quick-start/03/public)
-
-1.3. Create a **new blank** or **template-based** Transformation. Choose one option from the list in the sidebar:
+1.2. Create a **new blank** or **template-based** Transformation. Choose one option from the list in the sidebar:
 
 ![1120.png](https://cdn.owox.com/plugins/transformations/quick-start/04/public)
 

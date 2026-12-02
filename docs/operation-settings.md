@@ -108,7 +108,7 @@ In this case, there might be a typo in the project, dataset, or table name. Plea
 
 ![\_\_\_11.png](https://cdn.owox.com/plugins/transformations/operation-settings/11/public)
 
-In this case, you need to go to the '[Shared datasets](https://bi.owox.com/ui/app/none/shared-accesses)' page and grant access to the dataset used in this transformation. Follow the instructions provided [in this article](https://www.owox.com/docs/storages/google-bigquery/) to quickly perform the necessary actions.
+In this case, grant the OWOX BI service account access to the dataset used in this transformation: on the '**Used datasets**' tab, click the '**Share used datasets**' button and sign in with Google, or [grant access in BigQuery by hand](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#grant-access-in-bigquery-by-hand). Read more in the article [How to share BigQuery dataset with OWOX BI](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi).
 
 When the code validation is successfully passed, you will see a green mark that says "Valid SQL code." You can proceed to the next step of this instruction.
 

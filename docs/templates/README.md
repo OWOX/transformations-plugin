@@ -18,7 +18,7 @@ All the templates are organized in the "[Templates gallery](https://github.com/O
 
 ### List of available templates in the OWOX BI interface
 
-To access the templates from the product interface, go to the [Workspace page](https://bi.owox.com/ui/app/none/workspace), click on "**New**", and then select "**Transformation**".
+To access the templates from the product interface, open the Transformations plugin in OWOX Data Marts and click “**New transformation**”.
 
 ![\_\_\_110.png](https://cdn.owox.com/plugins/transformations/templates-readme/02/public)
 

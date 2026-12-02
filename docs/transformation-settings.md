@@ -174,6 +174,24 @@ When all datasets have the 'Granted' status, the red warning text next to the 'R
 
 You are all done.
 
+### Grant access in BigQuery by hand
+
+Signing in with Google works only for a Google account with the '**BigQuery Admin**' or '**BigQuery Data Owner**' role on the dataset. If you do not have such a role, or the sign-in does not work for you, ask someone who has the role to grant access to the OWOX BI service account directly in BigQuery.
+
+The OWOX BI service account of your project is shown on the '**Used datasets**' tab, in the sidebar where you share datasets, and in the Destination settings of an Operation. Click the copy icon next to it to copy the account.
+
+To grant access in BigQuery:
+
+1. Open the dataset in the [Google Cloud Console](https://console.cloud.google.com/bigquery).
+2. Click '**Sharing**' → '**Permissions**' → '**Add principal**'.
+3. Paste the OWOX BI service account into the '**New principals**' field.
+4. Select the '**BigQuery Data Editor**' role and click '**Save**'.
+
+The Transformation uses this access on its next run; you do not need to do anything else in OWOX BI.
+
+> **Note:**  
+> The '**Used datasets**' tab lists only the datasets shared through OWOX BI. After you grant access by hand, a dataset can still show the '**No access**' status there, and the warning next to the 'Run' button can stay. This affects only what the list shows: the Transformation runs with the access the service account actually has.
+
 ### How to use Google Sheets document as a data source for BigQuery table
 
 If you use a BigQuery table with data from Google Sheet documents then check [this article](https://www.owox.com/docs/sources/google-sheets/).
@@ -281,9 +299,7 @@ Let's look at the example below. This means that the 'Untitled transformation' c
 
 ### Step-by-step setup
 
-1.1. Go to the [Workspace page](https://bi.owox.com/ui/app/none/workspace). Click the "**New...**" button in the top panel and choose the “Transformation” menu item.
-
-![\_\_\_\_create-transfrom.png](https://cdn.owox.com/plugins/transformations/transformation-settings/36/public)
+1.1. Open the Transformations plugin in OWOX Data Marts and click the “**New transformation**” button.
 
 1.2. Create a **new blank** or **template-based** Transformation. Choose one option from the list in the sidebar:
 
