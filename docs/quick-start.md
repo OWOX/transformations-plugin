@@ -33,12 +33,12 @@ Why you should build your solution with OWOX BI Transformation:
 
 -   You are using the Google Cloud Platform and have an active project ([how to set up GCP](https://cloud.google.com/resource-manager/docs/creating-managing-projects)).
 -   The data you will work with is stored in Google BigQuery.
--   You have access to this data as **BigQuery Admin** or **BigQuery Data Owner**, and you can share access to the OWOX BI service account ([how to share access](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi)).
--   Your plan includes OWOX BI Transformation. If you don't see it in the OWOX BI interface, contact your OWOX manager ([bi@owox.com](bi@owox.com)).
+-   You have access to this data as **BigQuery Admin** or **BigQuery Data Owner** and can share it with the OWOX BI service account ([how to share access](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi)), or a colleague with one of these roles can [grant access in BigQuery by hand](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#grant-access-in-bigquery-by-hand).
+-   Your plan includes OWOX BI Transformation. If you don't see it under '**Plugins**' in OWOX Data Marts, contact your OWOX manager ([bi@owox.com](mailto:bi@owox.com)).
 
 ### Transformations and Operations
 
-In the OWOX BI interface, you can create Transformations and Operations (inside of Transformation).
+In the Transformations plugin, you can create Transformations and Operations (inside of Transformation).
 
 A Transformation is a set of one or more Operations grouped by common logic. You can run a Transformation manually or set up triggers for autoruns. Running a Transformation executes the Operation code in the order you specify.
 
@@ -46,7 +46,7 @@ An Operation is an SQL code snippet saved in the editor. This SQL code executes 
 
 ### Terms of Usage
 
-Read the terms of use in [this article with examples](https://www.owox.com/docs/getting-started/billing/consumption-units/).
+Read the terms of use in [this article with examples](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
 
 ## Create and run transformations: step-by-step instructions
 

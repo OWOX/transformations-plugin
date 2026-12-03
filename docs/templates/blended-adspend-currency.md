@@ -168,7 +168,7 @@ In this article, you will find step-by-step instructions about how to create a T
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 When you create a Transformation from a template, you can customize the list of Operations and their order, edit the SQL code, add or remove variables, [set up destinations](https://github.com/OWOX/transformations-plugin/blob/main/docs/operation-settings.md#destination-settings), and [add triggers for autoruns](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#triggers-tab). Best of all, you can use these templates without any limits.
 
@@ -192,7 +192,7 @@ If you have any feedback or suggestions, please feel free to reach out to us via
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 ## Template result: data schema of the final destination table
 

@@ -114,7 +114,7 @@ When the code validation is successfully passed, you will see a green mark that 
 
 ### Estimations of Operation runs
 
-If the SQL query is successfully validated, the number of Operation runs that will be counted upon the successful execution of the Transformation is displayed next to the "Valid SQL code" mark. You can find the definition of Operation run and examples of its calculation in the [Terms of Usage](https://www.owox.com/docs/getting-started/billing/consumption-units/).
+If the SQL query is successfully validated, the number of Operation runs that will be counted upon the successful execution of the Transformation is displayed next to the "Valid SQL code" mark. You can find the definition of Operation run and examples of its calculation in the [Terms of Usage](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
 
 ![\_\_\_\_04.png](https://cdn.owox.com/plugins/transformations/operation-settings/12/public)
 

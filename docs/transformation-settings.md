@@ -122,7 +122,7 @@ If you create the Transformation from scratch, immediately after creating the Tr
 
 ![Screenshot\_2023-05-19\_at\_18.36.00.png](https://cdn.owox.com/plugins/transformations/transformation-settings/11/public)
 
-After you write the SQL code, configure the Destination, and click the '**Save transformation**' button to save your changes. The list of datasets will be updated after a successful saving of the Transformation. If there is no access to one or more datasets, you will see a warning message "No access to datasets" next to the 'Run' button after saving.
+After you write the SQL code, configure the Destination, and click the '**Save transformation**' button to save your changes. The list of datasets will be updated after a successful saving of the Transformation. If access to one or more datasets has not been shared through OWOX BI, you will see a warning message "No access to datasets" next to the 'Run' button after saving.
 
 ![02.png](https://cdn.owox.com/plugins/transformations/transformation-settings/12/public)
 
@@ -187,7 +187,11 @@ To grant access in BigQuery:
 3. Paste the OWOX BI service account into the '**New principals**' field.
 4. Select the '**BigQuery Data Editor**' role and click '**Save**'.
 
+'**BigQuery Data Editor**' is the recommended role and is needed for a dataset an Operation writes to (its Destination). For a dataset the Transformation only reads, '**BigQuery Data Viewer**' is enough.
+
 The Transformation uses this access on its next run; you do not need to do anything else in OWOX BI. BigQuery picks the location of each query from the tables it reads, so this works for datasets in any location.
+
+To check the access, open the '**Code editor**' tab: SQL validation runs with the OWOX BI service account, so once the grant is in place the Operation shows '**Valid SQL code**' instead of the access error.
 
 > **Note:**  
 > The '**Granted**' status on the '**Used datasets**' tab reflects only access shared through OWOX BI. After you grant access by hand, a dataset can still show the '**No access**' status there, and the warning next to the 'Run' button can stay. This affects only what the list shows: the Transformation runs with the access the service account actually has.
@@ -208,7 +212,7 @@ Here you can see an empty list of triggers...
 
 ![trgrs15new.png](https://cdn.owox.com/plugins/transformations/transformation-settings/21/public)
 
-You can create multiple triggers for a Transformation. Please note that each Transformation run is charged according to the terms of use. Read more in [this article](https://www.owox.com/docs/getting-started/billing/consumption-units/).
+You can create multiple triggers for a Transformation. Please note that each Transformation run is charged according to the terms of use. Read more in [this article](https://docs.owox.com/docs/getting-started/billing/consumption-units/).
 
 ### Time trigger
 

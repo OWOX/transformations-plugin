@@ -102,8 +102,6 @@ FROM
 > **Note:**  
 > If you are struggling with getting the whole schema into the SQL query, ask an AI assistant to help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
 
-l gladly help you write all schema into the query. 
-
 SELECT  
 user,  
 clientId,  

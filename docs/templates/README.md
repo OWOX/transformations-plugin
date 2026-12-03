@@ -69,7 +69,7 @@ On the **Used datasets** tab, you can see a list of datasets specified in the SQ
 
 Check the **GCP project ID** and **Dataset ID**. If you see here the text 'YOUR\_VALUE', then go to step 1 and update variables with correct names.
 
-If the GCP Project ID and Dataset ID are correct, click the "**Share dataset**" button to grant access to this dataset. Please note that only users with BigQuery Admin or BigQuery Data Owner privileges can provide access. Read more about this [in the article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
+If the GCP Project ID and Dataset ID are correct, click the "**Share dataset**" button to grant access to this dataset. Please note that only users with BigQuery Admin or BigQuery Data Owner privileges can provide access. If you do not have such a role, ask a colleague who has it to [grant access in BigQuery by hand](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#grant-access-in-bigquery-by-hand). Read more about this [in the article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
 
 By following these three simple steps, you can easily customize any Transformation template according to your specific needs and ensure the successful execution of your requests. If you have any questions or need further assistance, don't hesitate to reach out to our support team. Happy transforming!
 

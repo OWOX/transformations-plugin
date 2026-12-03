@@ -75,7 +75,7 @@ In this article, you will find step-by-step instructions about how to create a T
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 When you create a Transformation from a template, you can customize the list of Operations and their order, edit the SQL code, add or remove variables ([list of variables for 'Merge Events into Sessions (App Data)' template](https://github.com/OWOX/transformations-plugin/blob/main/docs/templates/merge-events-app-data.md#variables-list-for-transformation-template-merge-events-into-sessions-app-data)), [set up destinations](https://github.com/OWOX/transformations-plugin/blob/main/docs/operation-settings.md#destination-settings), and [add triggers for autoruns](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#triggers-tab). Best of all, you can use these templates without any limits.
 
@@ -114,7 +114,7 @@ Specify the parameters of the GA4 events export table. In the Table ID, specify 
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 | Variable name | Type | Description | Example of value |
 | --- | --- | --- | --- |
