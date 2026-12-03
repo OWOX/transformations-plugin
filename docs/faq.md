@@ -20,7 +20,7 @@ Also, we **strongly recommend** making a copy of your table before adding a fiel
 #### 2.1 Example of adding a field at the end of the schema
 
 > **Note:**  
-> If you are struggling with getting the whole schema into the SQL query, [ask our SQL Copilot](https://www.owox.com/docs/), he will gladly help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
+> If you are struggling with getting the whole schema into the SQL query, ask an AI assistant to help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
 
 SELECT  
 \*,  
@@ -38,7 +38,7 @@ FROM
 #### 2.2 Example of adding field in the middle of the schema
 
 > **Note:**  
-> If you are struggling with getting the whole schema into the SQL query, [ask our SQL Copilot](https://www.owox.com/docs/), he will gladly help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
+> If you are struggling with getting the whole schema into the SQL query, ask an AI assistant to help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
 
 SELECT  
 user,  
@@ -65,7 +65,7 @@ FROM
 #### 2.3 Example of adding a field in struct datatype
 
 > **Note:**  
-> If you are struggling with getting the whole schema into the SQL query, [ask our SQL Copilot](https://www.owox.com/docs/), he will gladly help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
+> If you are struggling with getting the whole schema into the SQL query, ask an AI assistant to help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
 
 SELECT  
 user,  
@@ -100,9 +100,7 @@ FROM
 #### 2.4 Example of adding a field in repeated record datatype
 
 > **Note:**  
-> If you are struggling with getting the whole schema into the SQL query, [ask our SQL Copilot](https://www.owox.com/docs/), he will gladly help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
-
-l gladly help you write all schema into the query. 
+> If you are struggling with getting the whole schema into the SQL query, ask an AI assistant to help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
 
 SELECT  
 user,  
@@ -170,7 +168,7 @@ FROM
 #### 2.5 Example of upgrading schema from v2.04 to 2.05
 
 > **Note:**  
-> If you are struggling with getting the whole schema into the SQL query, [ask our SQL Copilot](https://www.owox.com/docs/), he will gladly help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
+> If you are struggling with getting the whole schema into the SQL query, ask an AI assistant to help you write all schema into the query. Here's the phrase you can start with:  `Hi, can you provide me with an SQL query, that includes all the fields from the table, including nested fields?`
 
 SELECT  
 platform,  

@@ -64,9 +64,7 @@ In this article, you will find step-by-step instructions about how to create a T
 
 ### Step-by-step setup
 
-**Step 1.** Go to the Workspace page and click the "New..." button in the top panel over the diagram. Choose the “Transformation” option in the popup menu.
-
-![](https://cdn.owox.com/plugins/transformations/templates-merge-events-app-data/01/public)
+**Step 1.** Open the Transformations plugin in OWOX Data Marts ('**Plugins**' → '**Transformations**' in the sidebar) and click the “**New transformation**” button.
 
 **Step 2.** Now you will see the dialog with Templates gallery options. Choose the "Merge Events into Sessions (App Data)" template from the list in the sidebar:  
 ![](https://cdn.owox.com/plugins/transformations/templates-merge-events-app-data/02/public)
@@ -77,11 +75,10 @@ In this article, you will find step-by-step instructions about how to create a T
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 When you create a Transformation from a template, you can customize the list of Operations and their order, edit the SQL code, add or remove variables ([list of variables for 'Merge Events into Sessions (App Data)' template](https://github.com/OWOX/transformations-plugin/blob/main/docs/templates/merge-events-app-data.md#variables-list-for-transformation-template-merge-events-into-sessions-app-data)), [set up destinations](https://github.com/OWOX/transformations-plugin/blob/main/docs/operation-settings.md#destination-settings), and [add triggers for autoruns](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#triggers-tab). Best of all, you can use these templates without any limits.
 
-The Transformations created from templates will also be displayed on the Workspace diagram, giving you a clear overview of your data transformation process.
 
 ### Run the Transformation and get analytics-ready data
 
@@ -117,7 +114,7 @@ Specify the parameters of the GA4 events export table. In the Table ID, specify 
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 | Variable name | Type | Description | Example of value |
 | --- | --- | --- | --- |

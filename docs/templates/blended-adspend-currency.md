@@ -25,7 +25,7 @@ All costs received as a result of Blended Adspend are exclusive of taxes. Learn 
 
 ### Getting started requirements
 
--   You created a unified dataset **OWOXBI\_BlendedAdSpend** as a destination for pipelines and custom data. [The link](https://www.owox.com/docs/storages/google-bigquery/) provides instructions about creating and sharing datasets with OWOX BI.  
+-   You created a unified dataset **OWOXBI\_BlendedAdSpend** as a destination for pipelines and custom data. See how to [create a dataset](https://cloud.google.com/bigquery/docs/datasets) and [share it with OWOX BI](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#how-to-share-bigquery-dataset-with-owox-bi).  
     
     > **Note:**  
     > Otherwise, you must modify the default variables in the transformation template and replace the existing dataset variable names _OWOXBI\_BlendedAdSpend_ with the ones specific to your dataset.
@@ -123,7 +123,7 @@ Please, note, that date ranges should be filled with date\_start and date\_end v
 -   In row 5 of the template, there is an example of filling in data for 2 months.
 -   In row 6 of the template, there is an example of filling in data for 1 week.
 
-**Step 3.** Follow the [instructions](https://www.owox.com/docs/sources/google-sheets/) for using the Google Sheets document as a data source for the BigQuery table. 
+**Step 3.** To use the Google Sheets document as a data source for the BigQuery table, share the document with the OWOX BI service account as a Viewer (the account is shown on the '**Used datasets**' tab). Read more in the Google Cloud guide [Query Google Drive data](https://cloud.google.com/bigquery/docs/external-data-drive). 
 
 **Step 4.** Change the variable `{{table_id_custom}}` in the 'Blended Adspend + GA4 Cost Data Import' transformation template to the table's name. For example, if the table has the name 'cute-gbq-project.OWOXBI\_BlendedAdSpend.custom\_data', specify 'custom\_data' in the variable:
 
@@ -154,9 +154,7 @@ In this article, you will find step-by-step instructions about how to create a T
 
 ### Step-by-step setup
 
-**Step 1.** Go to the Workspace page and click the "New..." button in the top panel over the diagram. Choose the “Transformation” option in the popup menu.
-
-![](https://cdn.owox.com/plugins/transformations/templates-blended-adspend-currency/08/public)
+**Step 1.** Open the Transformations plugin in OWOX Data Marts ('**Plugins**' → '**Transformations**' in the sidebar) and click the “**New transformation**” button.
 
 **Step 2.** Now you will see the dialog with Templates gallery options. Choose the 'Blended AdSpend + GA4 Cost Import (With Currency Convert)' template from the list in the sidebar:
 
@@ -170,11 +168,10 @@ In this article, you will find step-by-step instructions about how to create a T
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 When you create a Transformation from a template, you can customize the list of Operations and their order, edit the SQL code, add or remove variables, [set up destinations](https://github.com/OWOX/transformations-plugin/blob/main/docs/operation-settings.md#destination-settings), and [add triggers for autoruns](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#triggers-tab). Best of all, you can use these templates without any limits.
 
-The Transformations created from templates will also be displayed on the Workspace diagram, giving you a clear overview of your data transformation process.
 
 ### Run the Transformation and get analytics-ready data
 
@@ -195,7 +192,7 @@ If you have any feedback or suggestions, please feel free to reach out to us via
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 ## Template result: data schema of the final destination table
 

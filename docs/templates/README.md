@@ -16,11 +16,9 @@ In this article, we will guide you on where to find and explore the full list of
 
 All the templates are organized in the "[Templates gallery](https://github.com/OWOX/transformations-plugin/tree/main/docs/templates)" category of our Help Center. Here, you can find detailed descriptions for each template, from its configuration to the data schema in the final BigQuery table.
 
-### List of available templates in the OWOX BI interface
+### List of available templates in the Transformations plugin
 
-To access the templates from the product interface, go to the [Workspace page](https://bi.owox.com/ui/app/none/workspace), click on "**New**", and then select "**Transformation**".
-
-![\_\_\_110.png](https://cdn.owox.com/plugins/transformations/templates-readme/02/public)
+To access the templates from the product interface, open the Transformations plugin in OWOX Data Marts ('**Plugins**' → '**Transformations**' in the sidebar) and click “**New transformation**”.
 
 On the next screen, you will see a full list of available Transformation templates.  
 ![\_\_\_111.png](https://cdn.owox.com/plugins/transformations/templates-readme/03/public)
@@ -65,13 +63,13 @@ For instance, the "[Blended Adspend + GA4 Cost Data Import](https://github.com/O
 
 ### Step 3. Share access to used datasets
 
-On the **Used datasets** tab, you can see a list of datasets specified in the SQL queries of this Transformation. If the service account OWOX BI doesn't have access to a dataset, you will see a red text saying "No access."
+On the **Used datasets** tab, you can see a list of datasets specified in the SQL queries of this Transformation. If access to a dataset has not been shared through OWOX BI, you will see a red text saying "No access."
 
 ![\_\_\_\_03.png](https://cdn.owox.com/plugins/transformations/templates-readme/07/public)
 
 Check the **GCP project ID** and **Dataset ID**. If you see here the text 'YOUR\_VALUE', then go to step 1 and update variables with correct names.
 
-If the GCP Project ID and Dataset ID are correct, click the "**Share dataset**" button to grant access to this dataset. Please note that only users with BigQuery Admin or BigQuery Data Owner privileges can provide access. Read more about this [in the article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
+If the GCP Project ID and Dataset ID are correct, click the "**Share dataset**" button to grant access to this dataset. Please note that only users with BigQuery Admin or BigQuery Data Owner privileges can provide access. If you do not have such a role, ask a colleague who has it to [grant access in BigQuery by hand](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#grant-access-in-bigquery-by-hand). Read more about this [in the article](https://github.com/OWOX/transformations-plugin/blob/main/docs/transformation-settings.md#used-datasets-tab).
 
 By following these three simple steps, you can easily customize any Transformation template according to your specific needs and ensure the successful execution of your requests. If you have any questions or need further assistance, don't hesitate to reach out to our support team. Happy transforming!
 
@@ -87,7 +85,7 @@ To facilitate convenient data import from any data source: like databases such a
     You can export data from any data source in CSV format and upload it to a chosen cloud storage service, such as Google Cloud Storage, Amazon S3, or Google Drive.
     
 2.  **Granting Access to Storage**  
-    Then, it [grants our Service Account access](https://www.owox.com/docs/owox-extension/) to this Storage where the data is stored.
+    Then, it grants our Service Account access to this Storage where the data is stored.
     
 3.  **Script Development and Setup**  
     We develop a custom script for data processing in Transformation, which automatically loads the data into Google BigQuery from Storage.

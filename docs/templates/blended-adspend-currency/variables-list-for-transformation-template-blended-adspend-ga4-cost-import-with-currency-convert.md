@@ -16,7 +16,7 @@ Specify the period for which you want to perform the transformation.
 
 > **Important:**  
 > Using this template assumes that all your data is located within one GCP (Google Cloud Platform) project.  
-> If you store data in more than one project, please contact us via email at [bi@owox.com](bi@owox.com) before proceeding with the setup.
+> If you store data in more than one project, please contact us via email at [bi@owox.com](mailto:bi@owox.com) before proceeding with the setup.
 
 Specify the project, dataset, and table where data from pipelines from ad services to Google BigQuery is located.
 
