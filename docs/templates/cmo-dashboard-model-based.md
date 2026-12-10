@@ -176,7 +176,7 @@ This is a schema for the final table, that should be connected to the [dashboar
 | `channelGroup1` | STRING | First channel group. |
 | `channelGroup2` | STRING | Second channel group. |
 | `channelGroup3` | STRING | Third channel group. |
-| `deviceCategory` | STRING | The type of the user's device:<br>\- tv;<br>\- game console;<br>\- robot;<br>\- set-top box;<br>\- robot mobile;<br>\- unknown;<br>\- hacker;<br>\- virtual reality;<br>\- anonymizer;<br>[Full list and definitions](https://github.com/OWOX/streaming-plugin/blob/main/docs/hit-based/how-data-is-collected.md#the-definitions-of-device-categories-in-the-owoxbisessions-tables) |
+| `deviceCategory` | STRING | The type of the user's device:<br>\- tv;<br>\- game console;<br>\- robot;<br>\- set-top box;<br>\- robot mobile;<br>\- unknown;<br>\- hacker;<br>\- virtual reality;<br>\- anonymizer;<br>[Full list and definitions](https://github.com/OWOX/streaming-plugin/blob/main/docs/hit-based/how-data-is-collected.md#the-definitions-of-device-categories-in-the-owoxbi_sessions-tables) |
 | `browser` | STRING | The browser used. |
 | `browserVersion` | STRING | The version of the browser used. |
 | `operatingSystem` | STRING | The operation system used. |
